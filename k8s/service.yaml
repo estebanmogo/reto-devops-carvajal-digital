@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: reto-devops-service
+  namespace: reto-devops
+spec:
+  type: ClusterIP
+  selector:
+    app: reto-devops-app
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
+

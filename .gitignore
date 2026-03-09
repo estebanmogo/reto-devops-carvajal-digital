@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+dist/
+coverage/
+terraform.tfstate
+terraform.tfstate.*
+.terraform/
+*.log
+*.tfplan
+docs/
+*.zip

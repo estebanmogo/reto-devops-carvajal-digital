@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: reto-devops-config
+  namespace: reto-devops
+data:
+  PORT: "3000"
+  NODE_ENV: "production"
+

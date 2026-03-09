@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reto DevOps | APIs Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="background-orb background-orb-left"></div>
+    <div class="background-orb background-orb-right"></div>
+    <main class="page-shell">
+      <section class="hero">
+        <p class="eyebrow">Desafío práctico</p>
+        <h1>Dashboard de APIs para JokeAPI y RandomFox</h1>
+        <p class="hero-copy">
+          Una interfaz simple que consume dos fuentes públicas y está lista para ejecutarse
+          en contenedor.
+        </p>
+        <button id="refresh-all" class="primary-button">Actualizar contenido</button>
+      </section>
+
+      <section class="grid">
+        <article class="card" aria-labelledby="joke-title">
+          <div class="card-header">
+            <div>
+              <p class="card-kicker">Fuente 1</p>
+              <h2 id="joke-title">Chiste de Programación</h2>
+            </div>
+            <button class="ghost-button" data-refresh="joke">Recargar</button>
+          </div>
+          <p id="joke-status" class="status">Consultando JokeAPI...</p>
+          <p id="joke-content" class="card-content"></p>
+        </article>
+
+        <article class="card" aria-labelledby="fox-title">
+          <div class="card-header">
+            <div>
+              <p class="card-kicker">Fuente 2</p>
+              <h2 id="fox-title">Imagen Aleatoria de Zorro</h2>
+            </div>
+            <button class="ghost-button" data-refresh="fox">Recargar</button>
+          </div>
+          <p id="fox-status" class="status">Consultando RandomFox...</p>
+          <div class="image-frame">
+            <img id="fox-image" alt="Imagen aleatoria de un zorro" />
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,28 @@
+{
+  "name": "reto-mapi-devops",
+  "version": "1.0.0",
+  "description": "Dashboard que consume JokeAPI y RandomFox para el reto técnico DevOps.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "devops",
+    "docker",
+    "terraform",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.58.2"
+  }
+}
